@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "1234567890",
+      "address": "123 Main Street, New York, NY 10001"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "phone": "9876543210",
+      "address": "456 Oak Avenue, Los Angeles, CA 90001"
+    },
+    {
+      "id": 3,
+      "name": "Michael Johnson",
+      "email": "michael.johnson@example.com",
+      "phone": "5555555555",
+      "address": "789 Pine Road, Chicago, IL 60601"
+    },
+    {
+      "id": 4,
+      "name": "Sarah Williams",
+      "email": "sarah.williams@example.com",
+      "phone": "4444444444",
+      "address": "321 Elm Street, Houston, TX 77001"
+    },
+    {
+      "id": 5,
+      "name": "Robert Brown",
+      "email": "robert.brown@example.com",
+      "phone": "3333333333",
+      "address": "654 Maple Drive, Phoenix, AZ 85001"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
